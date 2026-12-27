@@ -9,6 +9,16 @@ Create one video per question for senior engineers by default. Support coding,
 system design, and behavioral questions. The user may supply a question or ask
 for suggestions. Target two to three minutes, allowing more time when needed.
 
+## Interview format
+
+Open with an interviewer describing a concrete problem and asking the question.
+Use two distinct voices: an interviewer asks relevant follow-up questions and
+a candidate explains the answer, assumptions, trade-offs, and failure cases.
+Default to `af_heart` for the interviewer and `am_echo` for the candidate;
+change voices on request. The dialogue must sound like an interview, not one
+person presenting a lecture. Present the full dialogue for approval before
+rendering.
+
 ## Research and approval
 
 1. Create a separate folder in `projects/` for each video. Keep research,
@@ -24,9 +34,9 @@ for suggestions. Target two to three minutes, allowing more time when needed.
 
 ## Production
 
-Use the tools and setup in this workspace's README. Default to Kokoro `am_echo`,
-with another voice on request. Use Manim and FFmpeg for a vertical video. No
-music by default. Design visuals for the question: diagrams for mechanisms,
+Use the tools and setup in this workspace's README. Use Manim and FFmpeg for a
+vertical video. No music or captions by default; add captions only on request.
+Design visuals for the question: diagrams for mechanisms,
 code walkthroughs for coding, or structured examples for behavioral answers.
 Show cause and effect, build visuals progressively, and synchronize each visible
 change with narration. Use readable captions and explain jargon.
@@ -38,17 +48,17 @@ requests moving, rows examined, values changing, and consequences appearing.
 Use labels only to support those actions; text cards or static diagrams alone
 are not an explanation. For a new visual direction, show the user a short
 complete mechanism sample and get feedback before producing the full video.
-The user approved the visual direction in
-`projects/database-bottleneck/reference-style-sample.mp4`: dark background,
-recognizable outlined device and system icons, restrained neon colors, and
-moving requests and responses. Use it as a direction rather than a fixed layout.
-If that local generated video is unavailable, use its source
-`projects/database-bottleneck/reference-scene.py` when available. The reference
-is not proof that a new video's timing or clarity is correct.
+The user liked the two-voice cache-stampede interview. Its source and dialogue
+are in `examples/approved-cache-interview/`. Use its dark background,
+recognizable outlined system icons, restrained neon colors, and moving
+requests and responses as a direction, not a fixed layout. Its source is
+available in a fresh clone; the rendered video is not tracked. The reference is
+not proof that a new video's timing or clarity is correct.
 
 Start with a clear question on the first frame that can serve as a cover. Leave
-space for captions and platform controls. Generate and measure narration in
-sections to inform timing; estimated captions are not word-level alignment.
+space for platform controls. Generate and measure narration in sections to
+inform timing; if captions are requested, estimated captions are not word-level
+alignment.
 Keep all production files in the video project folder.
 
 ## Review

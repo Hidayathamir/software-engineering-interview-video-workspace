@@ -2,7 +2,8 @@
 
 Create vertical interview explainer videos with `@interview-question-video`.
 Each video answers one question for a senior engineer, with reasoning, trade-offs,
-sources, narration, captions, and visuals. Target 2–3 minutes when practical.
+sources, two-voice interview narration, and visuals. Target 2–3 minutes when
+practical. Captions are optional and off by default.
 
 Create one folder per video under `projects/`. Supply a question or ask for
 suggestions. Approve the question, answer, and script before rendering.
@@ -33,6 +34,6 @@ The source workspace did not contain a license file.
 ## Review
 
 Check sources and assumptions, then approve the question, answer and script
-before rendering. After rendering, review playback, captions and the profile
+before rendering. After rendering, review playback, any captions and the profile
 cover on the target platform. Automated checks alone cannot establish that the
 video is readable or synchronized.
