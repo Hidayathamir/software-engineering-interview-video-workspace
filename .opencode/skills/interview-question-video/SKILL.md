@@ -69,6 +69,12 @@ provider record; a coding question might follow values through an array. These
 are possible approaches, not fixed templates. Change composition only when it
 improves the explanation; never add variation merely for decoration.
 
+Do not use the same layout for every video. Before coding, compare the chosen
+layout with recent approved samples. If the arrangement, focal object, or main
+action is substantially the same, redesign it unless the topic genuinely needs
+that structure. Consistent colors, typography, and icon style are allowed;
+a repeated composition is not.
+
 Start with a clear question on the first frame that can serve as a cover. Leave
 space for platform controls. Generate and measure narration in sections to
 inform timing; if captions are requested, estimated captions are not word-level
