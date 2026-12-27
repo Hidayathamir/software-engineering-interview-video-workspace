@@ -1,0 +1,37 @@
+# Local Python environments and model weights
+.kokoro-venv/
+.venv/
+kokoro-models/
+*.onnx
+*.onnx.data
+
+# Generated video, audio, and render output
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+**/media/
+
+# Individual video projects stay local; keep the folder guide in Git.
+/projects/*
+!/projects/README.md
+
+# Agent-generated task plans and specs stay local.
+/docs/superpowers/plans/
+/docs/superpowers/specs/
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.cache/
+.ruff_cache/
+.pytest_cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example

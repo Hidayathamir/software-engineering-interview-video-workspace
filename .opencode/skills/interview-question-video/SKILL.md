@@ -1,0 +1,60 @@
+---
+name: interview-question-video
+description: Create or revise vertical software engineering interview question explainer videos.
+---
+
+# Interview question videos
+
+Create one video per question for senior engineers by default. Support coding,
+system design, and behavioral questions. The user may supply a question or ask
+for suggestions. Target two to three minutes, allowing more time when needed.
+
+## Research and approval
+
+1. Create a separate folder in `projects/` for each video. Keep research,
+   scripts, code, assets, timelines, captions, and outputs there.
+2. Research technical claims with reliable sources. Record links and the claims
+   each source supports. State assumptions and avoid unsupported guarantees.
+3. Prepare the question, a senior-level answer with reasoning and trade-offs,
+   relevant follow-up questions, narration, and a matching visual sequence.
+   For behavioral topics, give an adaptable example rather than inventing the
+   user's personal experience.
+4. Ask the user to approve the question, answer, and script. Do not render until
+   approval. Incorporate requested changes and obtain approval again.
+
+## Production
+
+Use the tools and setup in this workspace's README. Default to Kokoro `am_echo`,
+with another voice on request. Use Manim and FFmpeg for a vertical video. No
+music by default. Design visuals for the question: diagrams for mechanisms,
+code walkthroughs for coding, or structured examples for behavioral answers.
+Show cause and effect, build visuals progressively, and synchronize each visible
+change with narration. Use readable captions and explain jargon.
+
+Every narrated action, observation, and state change must have a corresponding
+visible event at the moment it is spoken. Map each narration beat to its visual
+action and timing before rendering. Animate concrete entities and changes:
+requests moving, rows examined, values changing, and consequences appearing.
+Use labels only to support those actions; text cards or static diagrams alone
+are not an explanation. For a new visual direction, show the user a short
+complete mechanism sample and get feedback before producing the full video.
+The user approved the visual direction in
+`projects/database-bottleneck/reference-style-sample.mp4`: dark background,
+recognizable outlined device and system icons, restrained neon colors, and
+moving requests and responses. Use it as a direction rather than a fixed layout.
+If that local generated video is unavailable, use its source
+`projects/database-bottleneck/reference-scene.py` when available. The reference
+is not proof that a new video's timing or clarity is correct.
+
+Start with a clear question on the first frame that can serve as a cover. Leave
+space for captions and platform controls. Generate and measure narration in
+sections to inform timing; estimated captions are not word-level alignment.
+Keep all production files in the video project folder.
+
+## Review
+
+Verify claims, assumptions, visible steps, dimensions, duration, audio and
+caption timing. Inspect frames throughout and listen to the final audio when
+possible. Report any checks not performed; rendering alone does not prove
+readability, synchronization, or platform compatibility. Ask the user to review
+the video and its cover on the target platform.
