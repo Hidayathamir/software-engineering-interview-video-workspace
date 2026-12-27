@@ -55,6 +55,20 @@ requests and responses as a direction, not a fixed layout. Its source is
 available in a fresh clone; the rendered video is not tracked. The reference is
 not proof that a new video's timing or clarity is correct.
 
+## Design a layout for the topic
+
+Before animating, identify the entities, state changes, and relationships the
+viewer must follow. Choose a visual structure that makes this particular
+mechanism clear, and record that choice in the storyboard. Keep the visual
+language consistent, but do not default to the reference's arrangement of
+components or reuse its scene as the layout for an unrelated question.
+
+For example, a worker-retry question might use a queue timeline with visible
+job and stock states; a payment question might follow a single payment and its
+provider record; a coding question might follow values through an array. These
+are possible approaches, not fixed templates. Change composition only when it
+improves the explanation; never add variation merely for decoration.
+
 Start with a clear question on the first frame that can serve as a cover. Leave
 space for platform controls. Generate and measure narration in sections to
 inform timing; if captions are requested, estimated captions are not word-level
