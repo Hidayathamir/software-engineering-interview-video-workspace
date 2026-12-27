@@ -1,5 +1,6 @@
 # Local Python environments and model weights
 .kokoro-venv/
+.align-venv/
 .venv/
 kokoro-models/
 *.onnx

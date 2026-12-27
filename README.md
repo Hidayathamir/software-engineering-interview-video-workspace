@@ -31,6 +31,27 @@ The setup files and reusable helpers were adapted from the adjacent
 `system-design-video-workspace`; that folder is not needed to use this one.
 The source workspace did not contain a license file.
 
+## Optional word timing
+
+Use a separate environment; this does not modify `.kokoro-venv`. FFmpeg and
+Python 3.12 are required. From the workspace root:
+
+```sh
+uv venv --python 3.12 .align-venv
+uv pip install --python .align-venv/bin/python 'faster-whisper==1.2.1'
+.align-venv/bin/python scripts/align_words.py projects/example/narration.wav projects/example/words.json
+```
+
+Do not recreate an existing environment you want to keep. The first run
+downloads the `base.en` speech model. Specify `--model` for another model.
+The command refuses to overwrite an existing output. It processes local audio;
+model downloads need network access.
+
+Word recognition and timestamps are estimates, not verified synchronization.
+Compare the recognized words with the approved script, check uncertain words,
+and inspect frames around each visual action. This tool does not check whether
+the visuals explain the speech.
+
 ## Review
 
 Check sources and assumptions, then approve the question, answer and script

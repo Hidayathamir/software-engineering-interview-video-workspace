@@ -61,6 +61,12 @@ inform timing; if captions are requested, estimated captions are not word-level
 alignment.
 Keep all production files in the video project folder.
 
+For finer timing, use the optional word-timing tool in the root README. Compare
+its recognized words with the approved script and check uncertain timestamps.
+Use the estimated phrase onsets for visual actions, then inspect frames around
+those actions. If the tool is unavailable or fails, disclose that word-level
+timing was not checked. A timestamp does not prove visual meaning or sync.
+
 ## Review
 
 Verify claims, assumptions, visible steps, dimensions, duration, audio and
