@@ -52,6 +52,20 @@ Compare the recognized words with the approved script, check uncertain words,
 and inspect frames around each visual action. This tool does not check whether
 the visuals explain the speech.
 
+## Loudness
+
+Normalize finished narration to the reference level with the two-pass tool:
+
+```sh
+python3 scripts/normalize_loudness.py projects/example/video.mp4 projects/example/video-loud.mp4
+```
+
+Default target: **−18.9 LUFS integrated, −1.0 dBTP true peak**, measured from
+the user's approved reference video. This is a user-approved reference level,
+not a platform specification. One-pass `loudnorm` missed its target on our
+voice (−16.3 LUFS for a −14 target), so always use two passes and re-measure
+before delivery.
+
 ## Review
 
 Check sources and assumptions, then approve the question, answer and script

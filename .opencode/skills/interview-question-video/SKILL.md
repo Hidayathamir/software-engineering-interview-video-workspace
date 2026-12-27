@@ -94,3 +94,9 @@ caption timing. Inspect frames throughout and listen to the final audio when
 possible. Report any checks not performed; rendering alone does not prove
 readability, synchronization, or platform compatibility. Ask the user to review
 the video and its cover on the target platform.
+
+Normalize narration loudness with `scripts/normalize_loudness.py` to the
+workspace reference level (−18.9 LUFS, −1.0 dBTP) and re-measure with FFmpeg
+or Earshot before delivery. Never ship raw Kokoro voice levels: they measured
+about −25 LUFS, roughly 6 dB below the reference. Do not rely on a one-pass
+`loudnorm` result; verify the output file itself.
