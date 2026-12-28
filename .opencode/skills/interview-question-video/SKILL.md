@@ -21,8 +21,31 @@ rendering.
 
 ## Research and approval
 
+0. Before suggesting or creating a video, read `projects/INDEX.md` and check
+   for the same or a very similar topic. If found, tell the user and ask
+   whether to revise the existing video or create a new one. Do not create a
+   duplicate without explicit approval. Exclude suggested topics that are
+   already listed. If `projects/INDEX.md` does not exist (for example, on a
+   fresh clone, where it is git-ignored and stays local), create it first
+   with the header, status legend, and table below. A fresh clone starts
+   with an empty index and no memory of topics made elsewhere.
+
+   ```markdown
+   # Video topic index
+
+   Check this file before suggesting or creating a video. Do not create a
+   duplicate topic without explicit user approval.
+
+   Status: `draft` (folder created) → `approved` (user approved script) →
+   `rendered` (video file exists) → `published` (optional).
+
+   | Folder | Topic | Type | Date | Status |
+   |---|---|---|---|---|
+   ```
 1. Create a separate folder in `projects/` for each video. Keep research,
-   scripts, code, assets, timelines, captions, and outputs there.
+   scripts, code, assets, timelines, captions, and outputs there. Add one row
+   to `projects/INDEX.md` when you create the folder, and update its status
+   when the video is approved or rendered.
 2. Research technical claims with reliable sources. Record links and the claims
    each source supports. State assumptions and avoid unsupported guarantees.
 3. Prepare the question, a senior-level answer with reasoning and trade-offs,
